@@ -9,4 +9,4 @@
 // coverage:ignore-file
 
 /// The version of the `aud_audio_link` package.
-const String audAudioLinkVersion = '1.0.0';
+const String audAudioLinkVersion = '1.0.1';
